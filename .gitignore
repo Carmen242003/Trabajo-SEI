@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Vivado & Vitis HLS (temporales y caché) ---
+*.log
+*.jou
+*.str
+*.backup.*
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+vivado*.zip
+vitis_hls.log
+hls_component/
+csim/
+csynth/
+cosim/
+impl/
+
+# --- Datos binarios regenerables ---
+00_datos/*.npy
+
+# --- LaTeX auxiliares ---
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
